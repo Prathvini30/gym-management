@@ -4,7 +4,7 @@ from add_member import AddMemberWindow
 from view_member import ViewMemberWindow
 from attendance import AttendanceWindow
 from transaction import TransactionWindow
-from about import AboutWindow
+
 import sqlite3
 from db import connect_db
 from styles import ModernStyles
@@ -70,7 +70,7 @@ class GymManagementSystem(tk.Tk):
             ("View Members", self.open_view_member, "👥"),
             ("Attendance", self.open_attendance, "📊"),
             ("Transactions", self.open_transaction, "💳"),
-            ("About", self.open_about, "ℹ️")
+           
         ]
         
         for text, command, icon in buttons:
@@ -210,8 +210,7 @@ class GymManagementSystem(tk.Tk):
     def open_transaction(self):
         TransactionWindow(self)
     
-    def open_about(self):
-        AboutWindow(self)
+  
 
 if __name__ == "__main__":
     app = GymManagementSystem()
