@@ -14,7 +14,7 @@ This project helps gym owners and trainers manage members, attendance, and trans
 - View Members – Display all members with auto-generated IDs
 - Attendance – Mark and view attendance records
 - Transactions – Manage and track membership payments
-- About Us – Basic information about the system
+
 
 ### Technologies Used
 
