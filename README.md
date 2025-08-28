@@ -22,10 +22,6 @@ This project helps gym owners and trainers manage members, attendance, and trans
 - Tkinter (GUI design)
 - SQLite / MySQL (for storing data – if added)
 
-### Developers
-
-- Arif – Developer
-- Mainul – Developer
 
 ### Future Improvements
 
